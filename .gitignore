@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+reports/
+inputs/
+endpoints.csv
+endpoints.txt
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
