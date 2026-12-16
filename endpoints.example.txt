@@ -1,0 +1,3 @@
+# Replace these with the endpoints you own/use. HTTPS defaults to port 443.
+service.example.com
+management.example.com:8443
