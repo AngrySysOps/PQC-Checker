@@ -1,0 +1,3 @@
+fqdn,port
+service.example.com,443
+management.example.com,8443
